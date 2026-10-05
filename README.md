@@ -42,7 +42,7 @@ Most of my work sits at the intersection of three things: **infrastructure that 
 - 🔁 I write Terraform modules meant to be reused, not copy-pasted between environments
 - 🔐 Security-by-default: IAM least privilege, KMS, Secrets Manager, WAF, image scanning in-pipeline
 - 📉 I measure my work in things that went **down** — deploy time, cloud spend, MTTR, manual toil
-- 📍 Based in Tirupati, India · open to remote roles worldwide
+- 📍 Based in Tirupati, India · open to roles worldwide
 
 ---
 
